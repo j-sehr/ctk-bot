@@ -1,0 +1,8 @@
+services:
+    kv:
+      image: valkey/valkey:latest
+      ports:
+        - 6379:6379
+      volumes:
+        - ./kv-data:/data
+      command: valkey-server --save 60 1
